@@ -14,9 +14,13 @@ const menu = document.querySelector(".header__menu");
 const links = document.querySelectorAll(".header__link");
 
 burger.addEventListener("click", () => {
-  burger.classList.toggle("active");
+  const isExpanded = burger.classList.toggle('active');
   menu.classList.toggle("active");
   header.classList.toggle("active");
+
+  burger.setAttribute('aria-expanded', isExpanded);
+  burger.setAttribute('aria-label', isExpanded ? 'Закрыть меню' : 'Открыть меню');
+
   document.body.style.overflow = menu.classList.contains("active")
     ? "hidden"
     : "";

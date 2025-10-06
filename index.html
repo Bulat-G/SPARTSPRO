@@ -15,15 +15,17 @@
 <body class="page">
   <!-- Шапка с меню -->
   <header class="header">
-    <a href="#" class="header__logo"><img src="./icons/logo.svg" alt="Логотип"></a>
-    <nav class="header__menu">
-      <a class="header__link" href="#" class="header__nav-item">Главная</a>
-      <a class="header__link" href="#products" class="header__nav-item">Каталог</a>
-      <a class="header__link" href="#about" class="header__nav-item">О компании</a>
-      <a class="header__link" href="#" class="header__nav-item">Оплата и доставка</a>
-      <a class="header__link" href="#" class="header__nav-item">Контакты</a>
+    <a href="#" class="header__logo" aria-label="SPARTSPRO - переход на главную">
+      <img src="./icons/logo.svg" alt="Логотип SPARTSPRO">
+    </a>
+    <nav class="header__menu" id="header__menu" aria-label="Основное меню">
+      <a class="header__link" href="#">Главная</a>
+      <a class="header__link" href="#products">Каталог</a>
+      <a class="header__link" href="#about">О компании</a>
+      <a class="header__link" href="#">Оплата и доставка</a>
+      <a class="header__link" href="#">Контакты</a>
     </nav>
-    <button class="burger" type="button">
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="header__menu">
       <svg width="50" height="51" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect x="0.5" y="0.785706" width="49" height="49" rx="7.5" stroke="#272A33" />
         <rect class="burger__open" x="14" y="16.2857" width="23" height="2" rx="1" fill="#272A33" />
@@ -49,7 +51,8 @@
 
       </ul>
 
-      <button class="products__button button" type="button">Перейти в каталог</button>
+      <button class="products__button button" type="button" aria-label="Перейти в полный каталог оборудования">Перейти в
+        каталог</button>
     </section>
 
     <!-- Блок о компании -->
@@ -78,7 +81,7 @@
             получите
             коммерческое предложение с кратчайших сроков.</p>
 
-          <button class="about__button button" type="button">
+          <button class="about__button button" type="button" aria-label="Узнать больше о компании SPARTSPRO">
             Подробнее
           </button>
         </div>
