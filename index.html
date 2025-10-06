@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPARTSPRO</title>
+  <link rel="stylesheet" href="./styles/fonts.css">
+  <link rel="stylesheet" href="./styles/global.css">
+  <link rel="stylesheet" href="./styles/variables.css">
+  <link rel="stylesheet" href="./styles/index.css">
+  <link rel="stylesheet" href="./styles/media.css">
+</head>
+
+<body class="page">
+  <!-- Шапка с меню -->
+  <header class="header">
+    <a href="#" class="header__logo"><img src="./icons/logo.svg" alt="Логотип"></a>
+    <nav class="header__menu">
+      <a class="header__link" href="#" class="header__nav-item">Главная</a>
+      <a class="header__link" href="#products" class="header__nav-item">Каталог</a>
+      <a class="header__link" href="#about" class="header__nav-item">О компании</a>
+      <a class="header__link" href="#" class="header__nav-item">Оплата и доставка</a>
+      <a class="header__link" href="#" class="header__nav-item">Контакты</a>
+    </nav>
+    <button class="burger" type="button">
+      <svg width="50" height="51" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0.5" y="0.785706" width="49" height="49" rx="7.5" stroke="#272A33" />
+        <rect class="burger__open" x="14" y="16.2857" width="23" height="2" rx="1" fill="#272A33" />
+        <rect class="burger__open" x="14" y="24.2857" width="23" height="2" rx="1" fill="#272A33" />
+        <rect class="burger__open" x="14" y="32.2857" width="23" height="2" rx="1" fill="#272A33" />
+
+        <path class="burger__close"
+          d="M17.2898 32.7097C16.9034 32.3226 16.9034 31.695 17.2898 31.3079L31.2819 17.2903C31.6683 16.9032 32.2948 16.9032 32.6812 17.2903C33.0675 17.6774 33.0675 18.305 32.6812 18.6921L18.689 32.7097C18.3026 33.0968 17.6762 33.0968 17.2898 32.7097Z"
+          fill="#272A33" />
+        <path class="burger__close"
+          d="M32.7102 32.7097C33.0966 32.3226 33.0966 31.695 32.7102 31.3079L18.7181 17.2903C18.3317 16.9032 17.7052 16.9032 17.3188 17.2903C16.9325 17.6774 16.9325 18.305 17.3188 18.6921L31.311 32.7097C31.6974 33.0968 32.3238 33.0968 32.7102 32.7097Z"
+          fill="#272A33" />
+      </svg>
+    </button>
+  </header>
+
+  <main class="main">
+    <!-- Блок карточек товара -->
+    <section class="products" id="products">
+      <h2 class="title-h2">Рекомендуемое оборудование</h2>
+
+      <ul class="products__list">
+
+      </ul>
+
+      <button class="products__button button" type="button">Перейти в каталог</button>
+    </section>
+
+    <!-- Блок о компании -->
+    <section class="about" id="about">
+      <h2 class="about__title title-h2">О компании</h2>
+
+      <div class="about__content">
+        <div class="about__images">
+          <img class="about__image about__image_one" src="./images/about-1.jpg" alt="">
+          <img class="about__image" src="./images/about-2.jpg" alt="">
+          <img class="about__image" src="./images/about-3.jpg" alt="">
+        </div>
+        <div class="about__text">
+          <p class="about__head-text">Компания «SPARTSPRO» специализируется на поставках лифтового оборудования,
+            комплектующих и запчастей для лифтов и эскалаторов ведущих мировых и российских производителей.</p>
+
+          <ul class="about__list">
+            <li class="about__item">Гарантия качества – работаем только с проверенными производителями.</li>
+            <li class="about__item">Собственный склад – более 30 000 наименований В наличии для оперативных отгрузок.
+            </li>
+            <li class="about__item">Соблюдение сроков – приоритет компании: быстрая обработка заказов и доставка без
+              задержек.</li>
+          </ul>
+
+          <p class="about__paragraph">Мы обеспечиваем бесперебойные поставки для ваших проектов. Оставьте заявку и
+            получите
+            коммерческое предложение с кратчайших сроков.</p>
+
+          <button class="about__button button" type="button">
+            Подробнее
+          </button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Template для карточек товаров -->
+  <template id="card-template">
+    <li class="card">
+      <img src="" alt="" class="card__image">
+
+      <div class="card__info">
+        <h3 class="card__title"></h3>
+        <div class="card__options">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect class="card-check-mark" width="14" height="14" rx="7" fill="currentColor" />
+            <path d="M4 6.33333L6.21053 9L10 5" stroke="white" stroke-linecap="round" />
+          </svg>
+
+          <span class="card__option-text"></span>
+        </div>
+
+        <button class="card__button button" type="button">
+          Подробнее
+        </button>
+      </div>
+
+    </li>
+  </template>
+
+  <script defer src="cards.js"></script>
+  <script defer src="burger.js"></script>
+</body>
+
+</html>

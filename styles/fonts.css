@@ -1,0 +1,17 @@
+@font-face {
+	font-weight: 400 700;
+	font-family: 'OpenSans';
+	src:
+		local('OpenSans'),
+		url('../fonts/OpenSans.woff2') format('woff2 supports variations'),
+		url('../fonts/OpenSans.woff2') format('woff2-variations');
+}
+
+@font-face {
+	font-weight: 400 700;
+	font-family: 'Roboto';
+	src:
+		local('Roboto'),
+		url('/fonts/Roboto.woff2') format('woff2 supports variations'),
+		url('/fonts/Roboto.woff2') format('woff2-variations');
+}
