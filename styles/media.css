@@ -4,7 +4,7 @@
   }
 }
 
-@media (width <= 1160px) {
+@media (width <= 1200px) {
   .title-h2 {    
     font-size: clamp(20px, 0.41px + 2.55vw, 30px);
   }

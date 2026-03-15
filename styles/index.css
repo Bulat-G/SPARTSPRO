@@ -113,7 +113,6 @@
 
 .card__image {
   max-width: clamp(170px, 19.21px + 26.18vw, 220px);
-  max-height: clamp(170px, 19.21px + 26.18vw, 220px);
   margin: -1px;
   border-radius: 8px;
 }
